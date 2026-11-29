@@ -81,6 +81,7 @@ button {
   );
   border-bottom: 1px solid rgba(117,163,255,.25);
   box-shadow: 0 5px 22px rgba(12,25,65,.12);
+  padding: 0;
 }
 
 .header-inner {
@@ -88,7 +89,8 @@ button {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  min-height: 109px;
+  min-height: 100px;
+  height: 100px;
   gap: 30px;
 }
 
@@ -96,6 +98,7 @@ button {
   display: flex;
   align-items: center;
   flex-shrink: 0;
+  height: 100%;
 }
 
 .site-brand img {
